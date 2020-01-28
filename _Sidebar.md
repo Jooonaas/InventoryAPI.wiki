@@ -1,1 +1,1 @@
-# * Du kannst gerne meinem [Discord](https://discord.gg/ErkPssV) beitreten 
+# [Discord](https://discord.gg/ErkPssV)
