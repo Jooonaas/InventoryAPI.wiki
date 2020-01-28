@@ -20,7 +20,7 @@ Diese API dient dazu, den jeweiligen Developern das speichern von Items etc. zu 
 ***
 Die API bietet zwei Klassen:
 * `InventoryAPI` beinhaltet die jeweiligen Getter für die Datenbank
-* `Inventory` beinhaltet die jeweiligen Eigenschaften eines Items
+* `Inventory` beinhaltet die jeweiligen Eigenschaften eines Items [Inventory](https://github.com/Jooonaas/InventoryAPI/wiki/Inventory)
 
 ***
 Die Verbindung zur Datenbank muss selber aufgebaut werden! Die API stellt lediglich die Getter für die Query bereit!
