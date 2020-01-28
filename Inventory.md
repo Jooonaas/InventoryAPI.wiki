@@ -8,6 +8,7 @@ Eigenschaften von `Inventory`
 * `type` meint den Type des Inventars
 * `data` meint den JSON-String der Items
 
+Die Eigenschaften werden im Konstruktor übergeben!
 Ein Owner und Typ zusammen kombiniert dürfen nicht doppelt vorkommen!
 
 ***
