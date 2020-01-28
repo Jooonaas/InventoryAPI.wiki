@@ -12,7 +12,7 @@ Diese API dient dazu, den jeweiligen Developern das speichern von Items etc. zu 
 ***
 
 
-## Wie füge ich die API ein?
+## Wie importiere ich die API nach der Installation?
 * In `Typescript` mit `import 'inventory-api'`
 * In `JavaScript` mit `require('inventory-api')`
 
