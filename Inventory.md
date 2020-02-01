@@ -64,3 +64,8 @@ Eine Eigenschaft, die jedes Item besitzt, ist `amount` und gibt die Anzahl jenes
 _Alle Items aus dem Inventar bekommen_
 
 `getItems ()`
+
+Dieses Array beinhaltet alle Items und derren Properties
+
+
+***
