@@ -58,3 +58,9 @@ _Die Eigenschaften eines Items erhalten_
 * `item_name` meint den Namen des Items, dessen Eigenschaften zurückgegeben werden
 
 Eine Eigenschaft, die jedes Item besitzt, ist `amount` und gibt die Anzahl jenes Items wieder
+
+
+***
+_Alle Items aus dem Inventar bekommen_
+
+`getItems ()`
